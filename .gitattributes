@@ -1,0 +1,4 @@
+# Keep Linux line endings everywhere. Windows line endings break shell scripts inside containers.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary

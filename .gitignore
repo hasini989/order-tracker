@@ -1,0 +1,14 @@
+# Build output
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Editors and operating systems
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Secrets never go in Git
+.env
+*.pem
